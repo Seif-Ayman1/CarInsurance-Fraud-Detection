@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Temp files
+analyze_data.py
+read_nb.py
+*.tmp
+
+# IDE
+.vscode/
+.idea/
